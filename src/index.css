@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: #ecdd0a;
+    border-radius: 50%;
+}
