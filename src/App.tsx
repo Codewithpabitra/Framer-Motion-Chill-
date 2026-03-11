@@ -5,6 +5,7 @@ import MotonDiv from "./components/MotionDivs/MotonDiv";
 import BouncingLoader from "./components/BouncingLoader";
 import VariantButton from "./components/VariantButton";
 import FlippingCard from "./components/FlippingCard"
+import Card from "./components/Card"
 
 const App = () => {
   return (
@@ -14,7 +15,8 @@ const App = () => {
       {/* <MotonDiv /> */}
       {/* <BouncingLoader /> */}
       {/* <VariantButton /> */}
-      <FlippingCard />
+      {/* <FlippingCard /> */}
+      <Card />
     </div>
   );
 };
