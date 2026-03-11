@@ -6,6 +6,7 @@ import BouncingLoader from "./components/BouncingLoader";
 import VariantButton from "./components/VariantButton";
 import FlippingCard from "./components/FlippingCard"
 import Card from "./components/Card"
+import DargCard from "./components/DargCard"
 
 const App = () => {
   return (
@@ -16,7 +17,8 @@ const App = () => {
       {/* <BouncingLoader /> */}
       {/* <VariantButton /> */}
       {/* <FlippingCard /> */}
-      <Card />
+      {/* <Card /> */}
+      <DargCard />
     </div>
   );
 };
