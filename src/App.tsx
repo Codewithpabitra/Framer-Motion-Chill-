@@ -7,6 +7,8 @@ import VariantButton from "./components/VariantButton";
 import FlippingCard from "./components/FlippingCard"
 import Card from "./components/Card"
 import DargCard from "./components/DargCard"
+import AnimatedShape from "./components/AnimatedShape"
+import StaggerDiv from "./components/StaggerDiv";
 
 const App = () => {
   return (
@@ -18,7 +20,9 @@ const App = () => {
       {/* <VariantButton /> */}
       {/* <FlippingCard /> */}
       {/* <Card /> */}
-      <DargCard />
+      {/* <DargCard /> */}
+      {/* <AnimatedShape /> */}
+      <StaggerDiv />
     </div>
   );
 };
